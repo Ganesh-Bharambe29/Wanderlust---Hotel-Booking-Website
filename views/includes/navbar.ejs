@@ -40,6 +40,10 @@
                 <a class="nav-link" href="/listings">Explore</a>
             </div>
 
+            <div class="navbar-nav">
+                <a class="nav-link" href="/listings/new">Airbnb your home</a>
+            </div>
+            
             <div class="navbar-nav ms-auto">
                 <form class="d-flex" role="search">
                     <input class="form-control me-2 search-inp" type="search" placeholder="Search destinations" />
@@ -50,13 +54,17 @@
             </div>
 
             <div class="navbar-nav ms-auto">
-                <a class="nav-link" href="/listings/new">Airbnb your home</a>
+                    
                 <% if (!currUser) { %>
-                    <a class="nav-link " href="/signup"><b>Sign up</b></a>
-                    <a class="nav-link" href="/login"><b>Log in</b></a>
+                    <a class="nav-link auth-link" href="/signup"><b>Sign up</b></a>
+                    <a class="nav-link auth-link" href="/login"><b>Log in</b></a>
                  <% } %>
                  <% if (currUser) { %>
-                    <a class="nav-link" href="/logout"><b>Log out</b></a>
+                    <div class="user">
+                        <i class="fa-regular fa-circle-user"></i>
+                        <a class="nav-link logout" href="/logout"><b>Log out</b></a>
+                    </div>
+                    
                  <% } %>
                 
             </div>
